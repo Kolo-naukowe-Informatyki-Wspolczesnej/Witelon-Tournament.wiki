@@ -1,1 +1,35 @@
-Welcome to the Witelon-Tournament wiki!
+# [Witelon-Tournament] – Dokumentacja projektu
+
+Witaj w oficjalnej dokumentacji gry logiczno-programistycznej 2D stworzonej w silniku **Unity** jako wyzwanie konkursowe przygotowane przez **Collegium Witelona** dla uczniów szkół średnich.
+
+Celem gry jest zaprogramowanie optymalnej kolejki ruchów postaci tak, aby dotrzeć do mety w jak najkrótszym czasie i przy wykorzystaniu jak najmniejszej liczby kroków.
+
+---
+
+## Szybka nawigacja
+
+### Dla uczestników i organizatorów wyzwania
+* **[Zasady wyzwania i rozgrywki](Rules.md)** – reguły gry, sterowanie, działanie kolejki komend oraz opis przeszkód na planszy (bramki, przyciski, portale).
+* **[Instrukcja stanowiska i wyniki](Setup.md)** – jak przygotować grę na komputerach konkursowych, rejestrować nazwę szkoły oraz pobrać zbiorczy plik z wynikami (`wynik.csv`).
+
+### Dokumentacja techniczna (dla twórców)
+* **[Konfiguracja środowiska](Config.md)** – wymagana wersja Unity, używane pakiety, struktura folderów oraz ustawienia *Build Settings*.
+* **[Architektura kodu](Code.md)** – omówienie głównych klas C# oraz przepływu danych.
+* **[Co-znaczą-dane-tekstury](Texture.md)** – instrukcja mechanik stojących za danymi teksturami.
+* **[System punktacji i CSV](Punctation.md)** – techniczny opis działania timera, sesji gracza, obliczania wyniku oraz specyfikacji pliku eksportu.
+* **[Plan rozwoju](WhatNext.md)** – lista planowanych poprawek, oprawy graficznej oraz pomysłów na kolejne edycje wyzwania.
+
+* **[Autorzy](Authors.md)** - guilty pleasure
+---
+
+## Najważniejsze informacje o projekcie
+
+| Parametr | Wartość |
+| :--- | :--- |
+| **Silnik gry** | Unity `2022.3.62f3` |
+| **Język programowania** | C# |
+| **Typ gry** | Logiczna / Algorytmiczna 2D (Grid-based) |
+| **Organizator wyzwania** | Collegium Witelona |
+| **Grupa docelowa** | Uczniowie szkół średnich |
+| **Format eksportu wyników** | CSV (`wynik.csv`, separator `;`, UTF-8 BOM) |
+
