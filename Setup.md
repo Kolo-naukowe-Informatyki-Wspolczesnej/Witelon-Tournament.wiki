@@ -10,7 +10,7 @@ Gra przystosowana jest do jednoczesnej rywalizacji maksymalnie **4 drużyn** w j
 
 0. **Instrukcja dla uczestników (opcjonalnie):** Przed startem tury drużyna może otworzyć w menu głównym zakładkę **Jak Grać**, gdzie znajdują się opisy zasad oraz zapętlone wideo demonstrujące mechanikę gry.
 1. **Rozmieszczenie komputerów:** Ustaw stanowiska tak, aby uczestnicy nie widzieli ekranów przeciwnych drużyn.
-2. **Wgranie gry:** Skopiuj zbudowaną wersję gry (plik `.exe` wraz z folderem `*_Data` oraz `UnityPlayer.dll`) na dysk lokalny każdego z 4 komputerów.
+2. **Pobranie i wgranie gry:** Pobierz najnowszą gotową wersję gry (archiwum `.zip` z sekcji **Assets**) ze strony **[Releases na GitHubie](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/Witelon-Tournament/releases/latest)**, rozpakuj ją i skopiuj zawartość (plik `.exe` wraz z folderem `*_Data` oraz `UnityPlayer.dll`) na dysk lokalny każdego z 4 komputerów.
 3. **Weryfikacja przed startem:** Uruchom grę na każdym stanowisku, aby upewnić się, że okno poprawnie dopasowuje się do rozdzielczości monitora i działa klawiatura oraz mysz.
 
 ---

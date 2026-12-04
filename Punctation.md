@@ -11,7 +11,7 @@ Klasa statyczna `PlayerSession` odpowiada za utrzymanie nazwy reprezentowanej sz
 * **`PlayerName`** – właściwość przechowująca oczyszczoną (`Trim()`) nazwę szkoły wprowadzoną przed startem rozgrywki.
 * **`HasName`** – właściwość logiczna sprawdzająca, czy nazwa nie jest pusta ani złożona wyłącznie z białych znaków (`!string.IsNullOrWhiteSpace(PlayerName)`).
 * **`SetName(string name)`** – zapisuje nazwę szkoły w pamięci sesji po zatwierdzeniu formularza w menu głównym.
-* **`Clear()`** – czyści nazwę po zapisaniu wyniku (`ScoreSaver.Save`), co zabezpiecza plik CSV przed wielokrotnym dopisaniem tego samego podejścia (np. przy ponownym wejściu w trigger mety)[cite: 35, 38].
+* **`Clear()`** – czyści nazwę po zapisaniu wyniku (`ScoreSaver.Save`), co zabezpiecza plik CSV przed wielokrotnym dopisaniem tego samego podejścia (np. przy ponownym wejściu w trigger mety).
 
 ---
 
@@ -25,7 +25,7 @@ Za mierzenie czasu trwania podejścia odpowiada komponent `Timer`, uruchamiany a
 * **Obsługa cyklu gry:**
   * `StartTimer()` – aktywuje odliczanie.
   * `StopTimer()` – wywoływane przez `FinishPoint` w momencie wejścia gracza na metę; zatrzymuje licznik i aktualizuje tekst `postGameTimer`.
-  * `ResetTimer()` – zeruje `currentTime` przy pełnym resecie poziomu (`MenuController.CompleteReset()`) i natychmiast wznawia odliczanie[cite: 34, 37].
+  * `ResetTimer()` – zeruje `currentTime` przy pełnym resecie poziomu (`MenuController.CompleteReset()`) i natychmiast wznawia odliczanie.
 
 ---
 
@@ -33,26 +33,26 @@ Za mierzenie czasu trwania podejścia odpowiada komponent `Timer`, uruchamiany a
 
 Końcowa liczba punktów obliczana jest w metodzie `CommandExecutor.ShowWinPanel(double time)` po zatrzymaniu stopera na mecie:
 
-$$\text{Score} = 1000 - (\text{time} \times 5) - (\text{steps} \times 20)$$
+$$\text{Score} = 4000 - (\text{time} \times 5) - (\text{steps} \times 20)$$
 
 ### Składowe wzoru
 * **`1000`** – bazowa pula punktów za ukończenie poziomu.
 * **`time`** (`double`) – całkowity czas przejścia poziomu w sekundach pobrany z `Timer.GetFinalTime()`; każda sekunda odejmuje **5 punktów**.
-* **`steps`** (`int`) – liczba wykonanych instrukcji ruchu z kolejki (`commandsQueue`) zliczona podczas wykonywania sekwencji; każdy użyty krok (komenda) odejmuje **20 punktów**[cite: 34, 38].
+* **`steps`** (`int`) – liczba wykonanych instrukcji ruchu z kolejki (`commandsQueue`) zliczona podczas wykonywania sekwencji; każdy użyty krok (komenda) odejmuje **20 punktów**.
 
-> **Uwaga dotycząca licznika kroków:** Zmienna `steps` zlicza liczbę wywołanych komend kierunku (np. `MoveRight()`), a nie liczbę pojedynczych kratek siatki pokonanych podczas ruchu ślizgowego[cite: 36, 38].
+> **Uwaga dotycząca licznika kroków:** Zmienna `steps` zlicza liczbę wywołanych komend kierunku (np. `MoveRight()`), a nie liczbę pojedynczych kratek siatki pokonanych podczas ruchu ślizgowego.
 
 ---
 
 ## 4. Eksport wyników do pliku CSV (`ScoreSaver`)
 
-Po wyświetleniu panelu zwycięstwa (`winPanel`), jeśli `PlayerSession.HasName` zwraca `true`, wywoływana jest statyczna metoda `ScoreSaver.Save(PlayerName, time, steps, score)`[cite: 38].
+Po wyświetleniu panelu zwycięstwa (`winPanel`), jeśli `PlayerSession.HasName` zwraca `true`, wywoływana jest statyczna metoda `ScoreSaver.Save(PlayerName, time, steps, score)`.
 
 ### Parametry techniczne pliku
 * **Ścieżka docelowa:** `Path.Combine(Application.persistentDataPath, "wynik.csv")`
 * **Kodowanie:** `UTF-8 z BOM` (`new UTF8Encoding(true)`) – zapewnia poprawne wyświetlanie polskich znaków diakrytycznych w programie Microsoft Excel.
 * **Separator pól:** średnik (`;`)
-* **Tryb zapisu:** dopisywanie na końcu pliku (`File.AppendAllText`); jeśli plik jeszcze nie istnieje, skrypt automatycznie generuje wiersz nagłówkowy[cite: 33].
+* **Tryb zapisu:** dopisywanie na końcu pliku (`File.AppendAllText`); jeśli plik jeszcze nie istnieje, skrypt automatycznie generuje wiersz nagłówkowy.
 
 ### Struktura kolumn
 
@@ -62,4 +62,4 @@ Po wyświetleniu panelu zwycięstwa (`winPanel`), jeśli `PlayerSession.HasName`
 | **`Czas`** | `MM:SS:ms` | Sformatowany czas przejścia poziomu, np. `00:42:15` |
 | **`Ilość kroków`** | `int` (`InvariantCulture`) | Liczba wykonanych komend, np. `8` |
 | **`Wynik`** | `0.##` (`InvariantCulture`) | Obliczona punktacja z kropką jako separatorem dziesiętnym, np. `629.25` |
-| **`Data`** | `yyyy-MM-dd HH:mm:ss` | Lokalny znacznik czasu zapisu wyniku, np. `2026-12-04 11:30:05`[cite: 33] |
+| **`Data`** | `yyyy-MM-dd HH:mm:ss` | Lokalny znacznik czasu zapisu wyniku, np. `2026-12-04 11:30:05` |

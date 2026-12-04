@@ -4,6 +4,8 @@ Witaj w oficjalnej dokumentacji gry logiczno-programistycznej 2D stworzonej w si
 
 Celem gry jest zaprogramowanie optymalnej kolejki ruchów postaci tak, aby dotrzeć do mety w jak najkrótszym czasie i przy wykorzystaniu jak najmniejszej liczby kroków.
 
+> **Pobierz grę (Windows):** Gotową do uruchomienia paczkę z grą (bez potrzeby instalowania Unity) znajdziesz w sekcji **[Releases (Najnowsza wersja)](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/Witelon-Tournament/releases/latest)**.
+
 ---
 
 ## Szybka nawigacja

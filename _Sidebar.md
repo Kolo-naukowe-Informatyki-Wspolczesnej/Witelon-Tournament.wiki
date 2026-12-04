@@ -1,6 +1,6 @@
 ### Witelon-Tournament
 * **[Strona główna](Home)**
-
+* **[Pobierz grę (Releases)](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/Witelon-Tournament/releases/latest)**
 ---
 
 ### Dla uczestników i organizatorów
