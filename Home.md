@@ -1,4 +1,4 @@
-# Witelon-Tournament – Dokumentacja projektu
+# Witelon Tournament – Dokumentacja projektu
 
 Witaj w oficjalnej dokumentacji gry logiczno-programistycznej 2D stworzonej w silniku **Unity** jako wyzwanie konkursowe przygotowane przez **Collegium Witelona** dla uczniów szkół średnich.
 
