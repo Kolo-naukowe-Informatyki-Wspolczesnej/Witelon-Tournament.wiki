@@ -1,4 +1,4 @@
-# Witelon-Tournament – Dokumentacja projektu
+# Witelon Tournament – Dokumentacja projektu
 
 Witaj w oficjalnej dokumentacji gry logiczno-programistycznej 2D stworzonej w silniku **Unity** jako wyzwanie konkursowe przygotowane przez **Collegium Witelona** dla uczniów szkół średnich.
 
@@ -11,17 +11,18 @@ Celem gry jest zaprogramowanie optymalnej kolejki ruchów postaci tak, aby dotrz
 ## Szybka nawigacja
 
 ### Dla uczestników i organizatorów wyzwania
-* **[Zasady wyzwania i rozgrywki](Rules.md)** – reguły gry, sterowanie, działanie kolejki komend oraz opis przeszkód na planszy (bramki, przyciski, portale).
-* **[Instrukcja stanowiska i wyniki](Setup.md)** – jak przygotować grę na komputerach konkursowych, rejestrować nazwę szkoły oraz pobrać zbiorczy plik z wynikami (`wynik.csv`).
+### Dla uczestników i organizatorów wyzwania
+* **[Zasady wyzwania i rozgrywki](Rules)** – reguły gry, sterowanie, działanie kolejki komend oraz opis przeszkód na planszy (bramki, przyciski, portale).
+* **[Instrukcja stanowiska i wyniki](Setup)** – jak przygotować grę na komputerach konkursowych, rejestrować nazwę szkoły oraz pobrać zbiorczy plik z wynikami (`wynik.csv`).
 
 ### Dokumentacja techniczna (dla twórców)
-* **[Konfiguracja środowiska](Config.md)** – wymagana wersja Unity, używane pakiety, struktura folderów oraz ustawienia *Build Settings*.
-* **[Architektura kodu](Code.md)** – omówienie głównych klas C# oraz przepływu danych.
-* **[Co-znaczą-dane-tekstury](Texture.md)** – instrukcja mechanik stojących za danymi teksturami.
-* **[System punktacji i CSV](Punctation.md)** – techniczny opis działania timera, sesji gracza, obliczania wyniku oraz specyfikacji pliku eksportu.
-* **[Plan rozwoju](WhatNext.md)** – lista planowanych poprawek, oprawy graficznej oraz pomysłów na kolejne edycje wyzwania.
+* **[Konfiguracja środowiska](Config)** – wymagana wersja Unity, używane pakiety, struktura folderów oraz ustawienia *Build Settings*.
+* **[Architektura kodu](Code)** – omówienie głównych klas C# oraz przepływu danych.
+* **[Co znaczą dane tekstury](Texture)** – instrukcja mechanik stojących za danymi teksturami.
+* **[System punktacji i CSV](Punctation)** – techniczny opis działania timera, sesji gracza, obliczania wyniku oraz specyfikacji pliku eksportu.
+* **[Plan rozwoju](WhatNext)** – lista planowanych poprawek, oprawy graficznej oraz pomysłów na kolejne edycje wyzwania.
 
-* **[Autorzy](Authors.md)** - guilty pleasure
+* **[Autorzy](Authors)** - guilty pleasure
 ---
 
 ## Najważniejsze informacje o projekcie

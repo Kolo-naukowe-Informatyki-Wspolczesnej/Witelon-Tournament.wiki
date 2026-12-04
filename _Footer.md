@@ -1,0 +1,2 @@
+---
+**Witelon Tournament** | Projekt przygotowany przez **[Koło Naukowe Informatyki Współczesnej](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej)** dla **Collegium Witelona** • [Repozytorium kodu](https://github.com/Kolo-naukowe-Informatyki-Wspolczesnej/Witelon-Tournament) • [Autorzy](Authors)
