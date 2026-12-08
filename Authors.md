@@ -8,3 +8,4 @@ Ekipa odpowiedzialna za powstanie tego projektu:
   GitHub: [1JuliaKozlowska](https://github.com/1JuliaKozlowska)
 * **Mateusz Bogacz-Drewniak** – project manager trzymający cały ten projekt w ryzach oraz autor systemu automatycznego liczenia punktów  
   GitHub: [mateusz-bogacz-collegiumwitelona](https://github.com/mateusz-bogacz-collegiumwitelona/)
+* **Nadia Duplaga** - pomagała przy projektowaniu nowych poziomów... [NadiaDuplaga](https://github.com/NadiaDuplaga)
